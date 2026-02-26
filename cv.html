@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV</title>
+
+    <style>
+        *, ::before, ::after{
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+    body {
+        min-height: 100vh; /* Utilise min-height au lieu de height */
+        background-color: #ccc;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 20px; /* Espace autour du CV sur mobile */
+    }
+
+    .contenair {
+        background-color: #f1f1f1;
+        width: 100%; /* Prend toute la place dispo */
+        max-width: 850px; /* Un peu plus large pour le confort */
+        border-radius: 10px;
+        overflow: hidden; /* Pour que les coins arrondis fonctionnent avec l'entête */
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    /* Entête */
+    .te {
+        display: flex;
+        flex-wrap: wrap; /* Permet à l'image de passer dessous si besoin */
+        background-color: #1b0e0eb9;
+        color: #f1f1f1;
+        padding: 20px;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .S {
+        text-transform: uppercase;
+        font-size: clamp(1.5rem, 5vw, 2rem); /* Taille de police fluide */
+        font-weight: bold;
+    }
+
+    span { color: #c7b02d; }
+
+    img {
+        border-radius: 50%;
+        width: 120px;
+        height: 120px;
+        object-fit: cover;
+        border: 3px solid #c7b02d;
+    }
+
+    /* Barre de contact */
+    hr {
+        height: 4px;
+        background-color: #c7b02d;
+        border: none;
+    }
+
+    .tl {
+        display: flex;
+        flex-wrap: wrap; /* IMPORTANT pour mobile */
+        justify-content: space-around;
+        gap: 10px;
+        padding: 10px;
+        font-size: 13px;
+        color: #86761c;
+        background: #fff;
+    }
+
+    a { text-decoration: none; color: #86761c; font-weight: bold; }
+
+    /* Corps du CV */
+    .contenu {
+        display: flex;
+        flex-direction: row; /* Colonnes par défaut */
+    }
+
+    .a_gauche {
+        width: 35%;
+        padding: 20px;
+        background-color: #f9f9f9;
+    }
+
+    .a_droite {
+        width: 65%;
+        padding: 20px;
+        background-color: #c7b02d;
+        color: #1b0e0e;
+    }
+
+    h3 {
+        text-transform: uppercase;
+        font-size: 16px;
+        margin-bottom: 10px;
+        border-bottom: 2px solid #333;
+        display: inline-block;
+    }
+
+    ul { margin-left: 20px; margin-bottom: 15px; }
+    li { margin-bottom: 5px; }
+
+    /* --- LE CŒUR DU RESPONSIVE --- */
+    @media screen and (max-width: 768px) {
+        .contenu {
+            flex-direction: column; /* On empile les colonnes */
+        }
+
+        .a_gauche, .a_droite {
+            width: 100%; /* Chaque partie prend toute la largeur */
+        }
+        .te {
+            flex-direction: column;
+            text-align: center;
+        }
+        .tl {
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+        .S { margin-bottom: 15px; }
+    }  
+    </style>
+</head>
+<body>
+ <div class="contenair">
+    <div class="te">
+        <div class="gauche">
+            <p class="S">&nbsp;Sara &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;<span>GNAMBAKPO</span></p><br>
+            <p>&nbsp; Obtenir un poste de développeur web dans une entreprise innovante</p>
+        </div>  
+        <div class="img">
+             <img src="photo.jpeg" alt="" >
+        </div>
+    </div>
+    <div class="barre_horizontal">
+        <hr>
+        <div class="tl">
+         <p class="pe">Téléphone: 0199802214 &nbsp; &nbsp; &nbsp;</p>  
+         <p> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Adresse: Arafat 2 derrière le nouveau Pont &nbsp; &nbsp; &nbsp;</p>
+         <p class="pe2">  &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;Email:<a href="mailto:saragnambakpo@gmail.com ">saragnambakpo@gmail.com</a></p> 
+        </div>
+    </div><br>
+    <div class="patie_2">
+        <div class="contenu">
+        <div class="a_gauche">
+            <div class="apropos">
+                <h3>a propos de moi</h3>
+                <hr> <br>
+                <p>Étudiante en Licence d'Informatique de Gestion, je suis passionnée par la création de solutions web innovantes. Maîtrisant les fondamentaux du développement (HTML/CSS/JS) , je souhaite mettre mes compétences techniques au service d'une équipe dynamique pour contribuer à des projets concrets tout en continuant d'apprendre.</p><br>
+            </div>
+            <h3><strong>Compétences :</strong></h3> 
+            <ul>
+                <li><strong>Langages de programmation :</strong> HTML, CSS, JavaScript, PHP</li>
+                <li><strong>Framework :</strong> Tailwindcss,Bootstrap et React JS</li>
+                <li><strong>Bases de données :</strong> MySQL</li>
+                <li><strong>Systèmes d'exploitation : </strong> Windows, Linux</li>
+            </ul><br>
+            <h3><strong>Langues :</strong></h3>
+            <ul>
+                <li><strong>Français :</strong> courant</li>
+                <li><strong>Anglais :</strong> Débutant</li>
+                <li><strong>Fon :</strong> Langue Maternelle</li>
+            </ul>
+        </div>
+
+        <div class="a_droite">
+            <h3><strong>Formation :</strong></h3>
+            <ul>
+                <li><strong>Licence en Informatique de Gestion,</strong> Université de Parakou (2025-2026)</li><br>
+                <li><strong>Attestée en Acculturation de l'Entrepreneuriat Numérique,</strong> (2026)</li><br>
+                <li><strong>Baccalauréat scientifique,</strong> CETP La "Trinité" (2022-2023)</li><br>
+                <li><strong>Attestée en Informatique Général,</strong> ONG PENTAGONE (2022)</li>
+            </ul><br>
+            <h3><strong>Expérience professionnelle :</strong></h3>
+            <ul>
+            <li><strong>développeur web,</strong> ABC Company (2018-2020)</li><br>
+                <li>Développeur de sites web </li><br>
+                <li>Utilisation de technologies telles que HTML, CSS, JavaScript </li><br>
+            </ul><br>
+            <h3><strong>Centres d'intérêt :</strong></h3> 
+            <ul>
+                <li><strong>Développement web</strong></li>
+                <li><strong>Musique</strong></li>
+            </ul><br>
+        </div>
+        </div>
+    </div>
+    
+      
+    
+    
+ </div>
+</body>
+</html>
